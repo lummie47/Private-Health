@@ -4,7 +4,21 @@
 
 Private Health pairs a Wear OS watch with an Android phone over Bluetooth. The watch records heart rate and steps. On the phone, you can review your history, explore charts, and edit your sleep timeline. Neither app requests the `INTERNET` permission.
 
-If your watch mistakes reading for sleep, select that interval on the timeline and mark it as reading. You can undo the edit at any time. The original measurements stay intact, and gaps in the data remain visible.
+## Screenshots
+
+**On the watch**, tap to record when you go to bed, read, wake up, or get up. Each tap saves a timestamp. Tapping “Going to bed” alone does not count as time asleep.
+
+<p align="center">
+  <img src="docs/images/watch-marks.png" width="720" alt="Watch home screen with heart rate and steps, followed by quick actions for recording sleep-related events">
+</p>
+
+**On the phone**, select an interval on the sleep timeline and mark it as reading or time awake. You can undo the edit at any time. The original measurements stay intact, and gaps in the data remain visible.
+
+<p align="center">
+  <img src="docs/images/sleep-editor.png" width="440" alt="Sleep timeline and heart rate chart in dark mode alongside the interval editor in light mode">
+</p>
+
+*Both screenshots use sample data.*
 
 ## Getting started
 
@@ -64,6 +78,10 @@ The JVM tests cover interrupted connections, repeated delivery, and rejection of
 
 Private Health is for personal tracking. Sleep labels and watch readings can be inaccurate.
 
-## Third-party components
+## License
+
+The Private Health source code is available under the [MIT License](LICENSE). Third-party components retain their own licenses.
+
+### Third-party components
 
 See the [version catalog](gradle/libs.versions.toml) for library versions. The [Apache 2.0 license](docs/licenses/Apache-2.0.txt), [Gradle notices](docs/licenses/Gradle-NOTICE.txt), and [SQLCipher for Android license](docs/licenses/SQLCipher-Android.txt) apply to their respective third-party components.
