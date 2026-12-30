@@ -1,0 +1,5 @@
+<resources>
+    <bool name="direct_boot_available">true</bool>
+    <string name="direct_phone_host" translatable="false">local.health.phone.direct</string>
+    <string name="direct_watch_host" translatable="false">local.health.watch.direct</string>
+</resources>

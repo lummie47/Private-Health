@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <queries><package android:name="local.health.watch.debug" /></queries>
+    <uses-permission android:name="local.health.watch.debug.TRANSFER_ONCE" />
+    <application>
+        <activity android:name=".WatchImportActivity" android:exported="false" android:taskAffinity="" />
+    </application>
+</manifest>

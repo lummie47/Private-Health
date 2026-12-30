@@ -1,0 +1,15 @@
+<resources>
+    <string name="copy_title">Перенос истории</string>
+    <string name="copy_ask">Создать копию?</string>
+    <string name="copy_to">В «Личное» на этих часах попадут измерения, отметки и события активности. Оригиналы останутся здесь.</string>
+    <string name="copy_from">Скопировать историю из прежнего приложения на этих часах. Сначала остановите в нём сбор. Сопряжение не переносится.</string>
+    <string name="copy_open">Продолжить</string>
+    <string name="copy_allow">Скопировать</string>
+    <string name="copy_cancel">Отмена</string>
+    <string name="copy_wait">Подтвердите копирование в прежнем приложении.</string>
+    <string name="copy_busy">Проверяем и копируем историю. Оставьте приложение открытым.</string>
+    <string name="copy_denied">Не удалось подтвердить перенос. Проверьте версии приложений. Остановите сбор. Нужна пустая личная версия без пары.</string>
+    <string name="copy_cancelled">Перенос отменён. Оригиналы сохранены.</string>
+    <string name="moved">История перенесена</string>
+    <string name="copy_next">Оригиналы сохранены. Для доступа с телефона сверьте код в разделе «Безопасность».</string>
+</resources>

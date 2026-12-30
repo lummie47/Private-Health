@@ -1,0 +1,34 @@
+<resources>
+    <string name="queue">К передаче · %1$d</string>
+    <string name="queue_week">Первая запись ждёт неделю или дольше</string>
+    <string name="queue_unknown">Срок ожидания неизвестен</string>
+    <string name="queue_clock">Проверьте время на часах</string>
+    <string name="queue_since">Первая в очереди с\n%1$s</string>
+    <string name="sync_off">Автопередача недоступна в этой версии.</string>
+    <string name="sync_batches">Пакетов в очереди · %1$d</string>
+    <string name="sync_wait">Ждут подтверждения · %1$d</string>
+    <string name="queue_empty">Очередь пуста</string>
+    <string name="sync_first">Ответов пока нет</string>
+    <string name="sync_latest">Последний ответ\n%1$s</string>
+    <string name="sync_time_unknown">Время ответа неизвестно</string>
+    <string name="sync_total">Всего подтверждено · %1$d</string>
+    <string name="unknown">неизвестно</string>
+    <string name="yes">да</string>
+    <string name="no">нет</string>
+    <string name="mode_info">Что поддерживают часы. Эта проверка не запускает сбор.</string>
+    <string name="mode_pulse">Разовый пульс · %1$s</string>
+    <string name="mode_passive">Пульс в фоне · %1$s</string>
+    <string name="mode_steps">Шаги за интервал · %1$s</string>
+    <string name="mode_steps_daily">Шаги за день · %1$s</string>
+    <string name="mode_sleep">События сна · %1$s</string>
+    <string name="mode_totals">Итоги за день</string>
+    <string name="mode_distance">Расстояние · %1$s</string>
+    <string name="mode_calories">Калории · %1$s</string>
+    <string name="mode_floors">Этажи · %1$s</string>
+    <string name="mode_climb">Набор высоты · %1$s</string>
+    <string name="mode_retry">Проверить ещё раз</string>
+    <string name="mode_hardware">Данные об устройстве недоступны</string>
+    <string name="queue_title">Записи</string>
+    <string name="queue_link">Связь</string>
+    <string name="direct_title">Связь с телефоном</string>
+</resources>

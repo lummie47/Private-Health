@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
+    <application>
+        <activity android:name=".LinkActivity" android:exported="false"
+            android:excludeFromRecents="true" android:theme="@android:style/Theme.Material.NoActionBar" />
+        <service android:name=".DirectService" android:exported="false"
+            android:foregroundServiceType="connectedDevice" />
+        <service android:name=".DirectJob" android:exported="true"
+            android:permission="android.permission.BIND_JOB_SERVICE" />
+        <receiver android:name=".ReceiveWindow" android:exported="false" />
+    </application>
+</manifest>
